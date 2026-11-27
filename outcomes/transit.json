@@ -1,0 +1,27 @@
+{
+	"mw:id": 24,
+	"mw:name": "transit",
+	"mw:parent": null,
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"transit"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"S.BUSTP"
+		],
+		"osm": [
+			"highway=bus_stop",
+			"public_transport=stop_position"
+		],
+		"wikidata": [
+			"Q953806"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {}
+}

@@ -1,0 +1,33 @@
+{
+	"mw:id": 26,
+	"mw:name": "transit.station",
+	"mw:parent": "transit",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"station"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"S.BUSTN",
+			"S.MTRO",
+			"S.RSTN"
+		],
+		"osm": [
+			"amenity=bus_station",
+			"public_transport=station",
+			"railway=station"
+		],
+		"wikidata": [
+			"Q55488",
+			"Q928830"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q55488"
+	}
+}

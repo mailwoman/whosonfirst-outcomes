@@ -1,0 +1,57 @@
+{
+	"mw:id": 7,
+	"mw:name": "place.locality",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"locality",
+		"city",
+		"town",
+		"village"
+	],
+	"mw:default_for": [
+		"localadmin",
+		"locality"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"P.PPL",
+			"P.PPLA",
+			"P.PPLA2",
+			"P.PPLA3",
+			"P.PPLA4",
+			"P.PPLC",
+			"P.PPLF",
+			"P.PPLG",
+			"P.PPLL",
+			"P.PPLR",
+			"P.PPLS"
+		],
+		"osm": [
+			"place=city",
+			"place=hamlet",
+			"place=town",
+			"place=village"
+		],
+		"wikidata": [
+			"Q3957",
+			"Q486972",
+			"Q5084",
+			"Q515",
+			"Q532"
+		]
+	},
+	"mw:counter_evidence": {
+		"geonames": [
+			"P.PPLH",
+			"P.PPLQ",
+			"P.PPLW"
+		]
+	},
+	"wof:concordances": {
+		"wd:id": "Q486972"
+	}
+}

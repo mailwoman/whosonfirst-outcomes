@@ -1,0 +1,30 @@
+{
+	"mw:id": 22,
+	"mw:name": "venue.cemetery",
+	"mw:parent": "venue",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"cemetery",
+		"graveyard"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"S.CMTY"
+		],
+		"osm": [
+			"amenity=grave_yard",
+			"landuse=cemetery"
+		],
+		"wikidata": [
+			"Q39614"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q39614"
+	}
+}

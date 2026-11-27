@@ -1,0 +1,35 @@
+{
+	"mw:id": 16,
+	"mw:name": "natural.island",
+	"mw:parent": "natural",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"island",
+		"isle"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"T.ATOL",
+			"T.ISL",
+			"T.ISLET",
+			"T.ISLS"
+		],
+		"osm": [
+			"place=island",
+			"place=islet"
+		],
+		"wikidata": [
+			"Q23442",
+			"Q33837",
+			"Q42523"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q23442"
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"mw:id": 23,
+	"mw:name": "venue.stadium",
+	"mw:parent": "venue",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"stadium"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"S.STDM"
+		],
+		"osm": [
+			"leisure=stadium"
+		],
+		"wikidata": [
+			"Q483110"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q483110"
+	}
+}

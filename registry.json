@@ -1,0 +1,114 @@
+[
+	{
+		"mw:id": 1,
+		"mw:name": "address"
+	},
+	{
+		"mw:id": 2,
+		"mw:name": "address.street"
+	},
+	{
+		"mw:id": 3,
+		"mw:name": "address.intersection"
+	},
+	{
+		"mw:id": 4,
+		"mw:name": "place"
+	},
+	{
+		"mw:id": 5,
+		"mw:name": "place.neighbourhood"
+	},
+	{
+		"mw:id": 6,
+		"mw:name": "place.borough"
+	},
+	{
+		"mw:id": 7,
+		"mw:name": "place.locality"
+	},
+	{
+		"mw:id": 8,
+		"mw:name": "place.county"
+	},
+	{
+		"mw:id": 9,
+		"mw:name": "place.region"
+	},
+	{
+		"mw:id": 10,
+		"mw:name": "place.country"
+	},
+	{
+		"mw:id": 11,
+		"mw:name": "place.continent"
+	},
+	{
+		"mw:id": 12,
+		"mw:name": "postal"
+	},
+	{
+		"mw:id": 13,
+		"mw:name": "natural"
+	},
+	{
+		"mw:id": 14,
+		"mw:name": "natural.mountain"
+	},
+	{
+		"mw:id": 15,
+		"mw:name": "natural.water"
+	},
+	{
+		"mw:id": 16,
+		"mw:name": "natural.island"
+	},
+	{
+		"mw:id": 17,
+		"mw:name": "natural.forest"
+	},
+	{
+		"mw:id": 18,
+		"mw:name": "natural.beach"
+	},
+	{
+		"mw:id": 19,
+		"mw:name": "venue"
+	},
+	{
+		"mw:id": 20,
+		"mw:name": "venue.park"
+	},
+	{
+		"mw:id": 21,
+		"mw:name": "venue.campus"
+	},
+	{
+		"mw:id": 22,
+		"mw:name": "venue.cemetery"
+	},
+	{
+		"mw:id": 23,
+		"mw:name": "venue.stadium"
+	},
+	{
+		"mw:id": 24,
+		"mw:name": "transit"
+	},
+	{
+		"mw:id": 25,
+		"mw:name": "transit.airport"
+	},
+	{
+		"mw:id": 26,
+		"mw:name": "transit.station"
+	},
+	{
+		"mw:id": 27,
+		"mw:name": "transit.port"
+	},
+	{
+		"mw:id": 28,
+		"mw:name": "landmark"
+	}
+]

@@ -1,0 +1,37 @@
+{
+	"mw:id": 13,
+	"mw:name": "natural",
+	"mw:parent": null,
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"natural feature"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"H.GLCR",
+			"T.CAPE",
+			"T.CLF",
+			"T.DSRT",
+			"T.PLAT",
+			"T.VAL"
+		],
+		"osm": [
+			"natural=cape",
+			"natural=cliff",
+			"natural=glacier",
+			"natural=valley"
+		],
+		"wikidata": [
+			"Q185113",
+			"Q35666",
+			"Q39816",
+			"Q8514"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {}
+}

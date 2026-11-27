@@ -1,0 +1,32 @@
+{
+	"mw:id": 27,
+	"mw:name": "transit.port",
+	"mw:parent": "transit",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"port",
+		"harbour",
+		"harbor"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"H.HBR",
+			"L.PRT"
+		],
+		"osm": [
+			"amenity=ferry_terminal",
+			"industrial=port"
+		],
+		"wikidata": [
+			"Q44782"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q44782"
+	}
+}

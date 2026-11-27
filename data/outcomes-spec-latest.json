@@ -1,0 +1,1744 @@
+{
+	"counter_evidence": {
+		"geonames": {
+			"P.PPLH": [
+				"place.locality"
+			],
+			"P.PPLQ": [
+				"place.locality"
+			],
+			"P.PPLW": [
+				"place.locality"
+			]
+		},
+		"osm": {},
+		"wikidata": {}
+	},
+	"defaults": {
+		"address": [
+			"address"
+		],
+		"arcade": [
+			"venue"
+		],
+		"borough": [
+			"place.borough"
+		],
+		"building": [
+			"venue"
+		],
+		"campus": [
+			"venue.campus"
+		],
+		"concourse": [
+			"venue"
+		],
+		"continent": [
+			"place.continent"
+		],
+		"country": [
+			"place.country"
+		],
+		"county": [
+			"place.county"
+		],
+		"dependency": [
+			"place.country"
+		],
+		"disputed": [
+			"place.country"
+		],
+		"empire": [
+			"place"
+		],
+		"enclosure": [
+			"venue"
+		],
+		"installation": [
+			"venue"
+		],
+		"intersection": [
+			"address.intersection"
+		],
+		"localadmin": [
+			"place.locality"
+		],
+		"locality": [
+			"place.locality"
+		],
+		"macrocounty": [
+			"place.county"
+		],
+		"macrohood": [
+			"place.neighbourhood"
+		],
+		"macroregion": [
+			"place.region"
+		],
+		"marinearea": [
+			"natural.water"
+		],
+		"microhood": [
+			"place.neighbourhood"
+		],
+		"nation": [
+			"place.country"
+		],
+		"neighbourhood": [
+			"place.neighbourhood"
+		],
+		"ocean": [
+			"natural.water"
+		],
+		"postalcode": [
+			"postal"
+		],
+		"postalregion": [
+			"postal"
+		],
+		"region": [
+			"place.region"
+		],
+		"venue": [
+			"venue"
+		],
+		"wing": [
+			"venue"
+		]
+	},
+	"definitions": [
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"address"
+			],
+			"mw:evidence": {
+				"osm": [
+					"addr:housenumber=*"
+				],
+				"wikidata": [
+					"Q319608"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 1,
+			"mw:name": "address",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"address"
+			],
+			"wof:concordances": {
+				"wd:id": "Q319608"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"R.RD",
+					"R.ST"
+				],
+				"osm": [
+					"highway=living_street",
+					"highway=pedestrian",
+					"highway=primary",
+					"highway=residential",
+					"highway=secondary",
+					"highway=tertiary",
+					"highway=trunk",
+					"highway=unclassified"
+				],
+				"wikidata": [
+					"Q34442",
+					"Q79007"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 2,
+			"mw:name": "address.street",
+			"mw:parent": "address",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"street",
+				"road"
+			],
+			"wof:concordances": {
+				"wd:id": "Q79007"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"intersection"
+			],
+			"mw:evidence": {
+				"osm": [
+					"junction=yes"
+				],
+				"wikidata": [
+					"Q1788454"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 3,
+			"mw:name": "address.intersection",
+			"mw:parent": "address",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"intersection",
+				"junction"
+			],
+			"wof:concordances": {
+				"wd:id": "Q1788454"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"empire"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"A.ADMD"
+				],
+				"osm": [
+					"boundary=administrative"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 4,
+			"mw:name": "place",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"place"
+			],
+			"wof:concordances": {}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"macrohood",
+				"microhood",
+				"neighbourhood"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"P.PPLX"
+				],
+				"osm": [
+					"place=neighbourhood",
+					"place=quarter",
+					"place=suburb"
+				],
+				"wikidata": [
+					"Q123705"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 5,
+			"mw:name": "place.neighbourhood",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"neighbourhood",
+				"neighborhood"
+			],
+			"wof:concordances": {
+				"wd:id": "Q123705"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"borough"
+			],
+			"mw:evidence": {
+				"osm": [
+					"place=borough"
+				],
+				"wikidata": [
+					"Q211690"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 6,
+			"mw:name": "place.borough",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"borough"
+			],
+			"wof:concordances": {}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {
+				"geonames": [
+					"P.PPLH",
+					"P.PPLQ",
+					"P.PPLW"
+				]
+			},
+			"mw:default_for": [
+				"localadmin",
+				"locality"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"P.PPL",
+					"P.PPLA",
+					"P.PPLA2",
+					"P.PPLA3",
+					"P.PPLA4",
+					"P.PPLC",
+					"P.PPLF",
+					"P.PPLG",
+					"P.PPLL",
+					"P.PPLR",
+					"P.PPLS"
+				],
+				"osm": [
+					"place=city",
+					"place=hamlet",
+					"place=town",
+					"place=village"
+				],
+				"wikidata": [
+					"Q3957",
+					"Q486972",
+					"Q5084",
+					"Q515",
+					"Q532"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 7,
+			"mw:name": "place.locality",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"locality",
+				"city",
+				"town",
+				"village"
+			],
+			"wof:concordances": {
+				"wd:id": "Q486972"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"county",
+				"macrocounty"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"A.ADM2"
+				],
+				"osm": [
+					"place=county"
+				],
+				"wikidata": [
+					"Q13220204",
+					"Q28575"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 8,
+			"mw:name": "place.county",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"county"
+			],
+			"wof:concordances": {
+				"wd:id": "Q28575"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"macroregion",
+				"region"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"A.ADM1"
+				],
+				"osm": [
+					"place=province",
+					"place=region",
+					"place=state"
+				],
+				"wikidata": [
+					"Q10864048"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 9,
+			"mw:name": "place.region",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"region",
+				"state",
+				"province"
+			],
+			"wof:concordances": {
+				"wd:id": "Q10864048"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"country",
+				"dependency",
+				"disputed",
+				"nation"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"A.PCL",
+					"A.PCLD",
+					"A.PCLF",
+					"A.PCLI",
+					"A.PCLIX",
+					"A.PCLS",
+					"A.TERR"
+				],
+				"osm": [
+					"place=country"
+				],
+				"wikidata": [
+					"Q3624078",
+					"Q6256"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 10,
+			"mw:name": "place.country",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"country",
+				"nation"
+			],
+			"wof:concordances": {
+				"wd:id": "Q6256"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"continent"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"L.CONT"
+				],
+				"osm": [
+					"place=continent"
+				],
+				"wikidata": [
+					"Q5107"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 11,
+			"mw:name": "place.continent",
+			"mw:parent": "place",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"continent"
+			],
+			"wof:concordances": {
+				"wd:id": "Q5107"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"postalcode",
+				"postalregion"
+			],
+			"mw:evidence": {
+				"osm": [
+					"boundary=postal_code"
+				],
+				"wikidata": [
+					"Q37447"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 12,
+			"mw:name": "postal",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"postcode",
+				"postal code",
+				"zip code"
+			],
+			"wof:concordances": {
+				"wd:id": "Q37447"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"H.GLCR",
+					"T.CAPE",
+					"T.CLF",
+					"T.DSRT",
+					"T.PLAT",
+					"T.VAL"
+				],
+				"osm": [
+					"natural=cape",
+					"natural=cliff",
+					"natural=glacier",
+					"natural=valley"
+				],
+				"wikidata": [
+					"Q185113",
+					"Q35666",
+					"Q39816",
+					"Q8514"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 13,
+			"mw:name": "natural",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"natural feature"
+			],
+			"wof:concordances": {}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"T.BUTE",
+					"T.HLL",
+					"T.MT",
+					"T.MTS",
+					"T.PK",
+					"T.PKS",
+					"T.VLC"
+				],
+				"osm": [
+					"natural=peak",
+					"natural=volcano"
+				],
+				"wikidata": [
+					"Q54050",
+					"Q8072",
+					"Q8502"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 14,
+			"mw:name": "natural.mountain",
+			"mw:parent": "natural",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"mountain",
+				"mount",
+				"peak"
+			],
+			"wof:concordances": {
+				"wd:id": "Q8502"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"marinearea",
+				"ocean"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"H.BAY",
+					"H.GULF",
+					"H.LK",
+					"H.LKS",
+					"H.OCN",
+					"H.RSV",
+					"H.SD",
+					"H.SEA",
+					"H.STM",
+					"H.STRT"
+				],
+				"osm": [
+					"natural=bay",
+					"natural=strait",
+					"natural=water",
+					"place=ocean",
+					"place=sea",
+					"waterway=river"
+				],
+				"wikidata": [
+					"Q165",
+					"Q23397",
+					"Q39594",
+					"Q4022",
+					"Q9430"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 15,
+			"mw:name": "natural.water",
+			"mw:parent": "natural",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"water",
+				"lake",
+				"river",
+				"sea"
+			],
+			"wof:concordances": {}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"T.ATOL",
+					"T.ISL",
+					"T.ISLET",
+					"T.ISLS"
+				],
+				"osm": [
+					"place=island",
+					"place=islet"
+				],
+				"wikidata": [
+					"Q23442",
+					"Q33837",
+					"Q42523"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 16,
+			"mw:name": "natural.island",
+			"mw:parent": "natural",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"island",
+				"isle"
+			],
+			"wof:concordances": {
+				"wd:id": "Q23442"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"V.FRST"
+				],
+				"osm": [
+					"landuse=forest",
+					"natural=wood"
+				],
+				"wikidata": [
+					"Q4421"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 17,
+			"mw:name": "natural.forest",
+			"mw:parent": "natural",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"forest",
+				"wood"
+			],
+			"wof:concordances": {
+				"wd:id": "Q4421"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"T.BCH"
+				],
+				"osm": [
+					"natural=beach"
+				],
+				"wikidata": [
+					"Q40080"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 18,
+			"mw:name": "natural.beach",
+			"mw:parent": "natural",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"beach"
+			],
+			"wof:concordances": {
+				"wd:id": "Q40080"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"arcade",
+				"building",
+				"concourse",
+				"enclosure",
+				"installation",
+				"venue",
+				"wing"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"S.BLDG",
+					"S.CH",
+					"S.CSTL",
+					"S.HSP",
+					"S.HTL",
+					"S.MUS"
+				],
+				"osm": [
+					"aeroway=aerodrome",
+					"amenity=place_of_worship",
+					"tourism=museum"
+				],
+				"wikidata": [
+					"Q16560",
+					"Q16970",
+					"Q23413",
+					"Q33506",
+					"Q41176"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 19,
+			"mw:name": "venue",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"venue"
+			],
+			"wof:concordances": {
+				"wd:id": "Q17350442"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"L.PRK"
+				],
+				"osm": [
+					"boundary=national_park",
+					"leisure=park"
+				],
+				"wikidata": [
+					"Q22698",
+					"Q46169"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 20,
+			"mw:name": "venue.park",
+			"mw:parent": "venue",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"park"
+			],
+			"wof:concordances": {
+				"wd:id": "Q22698"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [
+				"campus"
+			],
+			"mw:evidence": {
+				"geonames": [
+					"S.UNIV"
+				],
+				"osm": [
+					"amenity=college",
+					"amenity=university"
+				],
+				"wikidata": [
+					"Q3918"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 21,
+			"mw:name": "venue.campus",
+			"mw:parent": "venue",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"campus"
+			],
+			"wof:concordances": {}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"S.CMTY"
+				],
+				"osm": [
+					"amenity=grave_yard",
+					"landuse=cemetery"
+				],
+				"wikidata": [
+					"Q39614"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 22,
+			"mw:name": "venue.cemetery",
+			"mw:parent": "venue",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"cemetery",
+				"graveyard"
+			],
+			"wof:concordances": {
+				"wd:id": "Q39614"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"S.STDM"
+				],
+				"osm": [
+					"leisure=stadium"
+				],
+				"wikidata": [
+					"Q483110"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 23,
+			"mw:name": "venue.stadium",
+			"mw:parent": "venue",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"stadium"
+			],
+			"wof:concordances": {
+				"wd:id": "Q483110"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"S.BUSTP"
+				],
+				"osm": [
+					"highway=bus_stop",
+					"public_transport=stop_position"
+				],
+				"wikidata": [
+					"Q953806"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 24,
+			"mw:name": "transit",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"transit"
+			],
+			"wof:concordances": {}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"S.AIRF",
+					"S.AIRP"
+				],
+				"osm": [
+					"aeroway=aerodrome"
+				],
+				"wikidata": [
+					"Q1248784",
+					"Q644371"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 25,
+			"mw:name": "transit.airport",
+			"mw:parent": "transit",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"airport"
+			],
+			"wof:concordances": {
+				"wd:id": "Q1248784"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"S.BUSTN",
+					"S.MTRO",
+					"S.RSTN"
+				],
+				"osm": [
+					"amenity=bus_station",
+					"public_transport=station",
+					"railway=station"
+				],
+				"wikidata": [
+					"Q55488",
+					"Q928830"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 26,
+			"mw:name": "transit.station",
+			"mw:parent": "transit",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"station"
+			],
+			"wof:concordances": {
+				"wd:id": "Q55488"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"H.HBR",
+					"L.PRT"
+				],
+				"osm": [
+					"amenity=ferry_terminal",
+					"industrial=port"
+				],
+				"wikidata": [
+					"Q44782"
+				]
+			},
+			"mw:facet": "identity",
+			"mw:id": 27,
+			"mw:name": "transit.port",
+			"mw:parent": "transit",
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"port",
+				"harbour",
+				"harbor"
+			],
+			"wof:concordances": {
+				"wd:id": "Q44782"
+			}
+		},
+		{
+			"mw:concepts": [],
+			"mw:counter_evidence": {},
+			"mw:default_for": [],
+			"mw:evidence": {
+				"geonames": [
+					"S.MNMT"
+				],
+				"osm": [
+					"historic=monument",
+					"tourism=attraction"
+				],
+				"wikidata": [
+					"Q4989906",
+					"Q570116"
+				]
+			},
+			"mw:facet": "role",
+			"mw:id": 28,
+			"mw:name": "landmark",
+			"mw:parent": null,
+			"mw:status": "current",
+			"mw:superseded_by": null,
+			"name:eng_p": [
+				"landmark",
+				"attraction"
+			],
+			"wof:concordances": {
+				"wd:id": "Q570116"
+			}
+		}
+	],
+	"evidence": {
+		"geonames": {
+			"A.ADM1": [
+				"place.region"
+			],
+			"A.ADM2": [
+				"place.county"
+			],
+			"A.ADMD": [
+				"place"
+			],
+			"A.PCL": [
+				"place.country"
+			],
+			"A.PCLD": [
+				"place.country"
+			],
+			"A.PCLF": [
+				"place.country"
+			],
+			"A.PCLI": [
+				"place.country"
+			],
+			"A.PCLIX": [
+				"place.country"
+			],
+			"A.PCLS": [
+				"place.country"
+			],
+			"A.TERR": [
+				"place.country"
+			],
+			"H.BAY": [
+				"natural.water"
+			],
+			"H.GLCR": [
+				"natural"
+			],
+			"H.GULF": [
+				"natural.water"
+			],
+			"H.HBR": [
+				"transit.port"
+			],
+			"H.LK": [
+				"natural.water"
+			],
+			"H.LKS": [
+				"natural.water"
+			],
+			"H.OCN": [
+				"natural.water"
+			],
+			"H.RSV": [
+				"natural.water"
+			],
+			"H.SD": [
+				"natural.water"
+			],
+			"H.SEA": [
+				"natural.water"
+			],
+			"H.STM": [
+				"natural.water"
+			],
+			"H.STRT": [
+				"natural.water"
+			],
+			"L.CONT": [
+				"place.continent"
+			],
+			"L.PRK": [
+				"venue.park"
+			],
+			"L.PRT": [
+				"transit.port"
+			],
+			"P.PPL": [
+				"place.locality"
+			],
+			"P.PPLA": [
+				"place.locality"
+			],
+			"P.PPLA2": [
+				"place.locality"
+			],
+			"P.PPLA3": [
+				"place.locality"
+			],
+			"P.PPLA4": [
+				"place.locality"
+			],
+			"P.PPLC": [
+				"place.locality"
+			],
+			"P.PPLF": [
+				"place.locality"
+			],
+			"P.PPLG": [
+				"place.locality"
+			],
+			"P.PPLL": [
+				"place.locality"
+			],
+			"P.PPLR": [
+				"place.locality"
+			],
+			"P.PPLS": [
+				"place.locality"
+			],
+			"P.PPLX": [
+				"place.neighbourhood"
+			],
+			"R.RD": [
+				"address.street"
+			],
+			"R.ST": [
+				"address.street"
+			],
+			"S.AIRF": [
+				"transit.airport"
+			],
+			"S.AIRP": [
+				"transit.airport"
+			],
+			"S.BLDG": [
+				"venue"
+			],
+			"S.BUSTN": [
+				"transit.station"
+			],
+			"S.BUSTP": [
+				"transit"
+			],
+			"S.CH": [
+				"venue"
+			],
+			"S.CMTY": [
+				"venue.cemetery"
+			],
+			"S.CSTL": [
+				"venue"
+			],
+			"S.HSP": [
+				"venue"
+			],
+			"S.HTL": [
+				"venue"
+			],
+			"S.MNMT": [
+				"landmark"
+			],
+			"S.MTRO": [
+				"transit.station"
+			],
+			"S.MUS": [
+				"venue"
+			],
+			"S.RSTN": [
+				"transit.station"
+			],
+			"S.STDM": [
+				"venue.stadium"
+			],
+			"S.UNIV": [
+				"venue.campus"
+			],
+			"T.ATOL": [
+				"natural.island"
+			],
+			"T.BCH": [
+				"natural.beach"
+			],
+			"T.BUTE": [
+				"natural.mountain"
+			],
+			"T.CAPE": [
+				"natural"
+			],
+			"T.CLF": [
+				"natural"
+			],
+			"T.DSRT": [
+				"natural"
+			],
+			"T.HLL": [
+				"natural.mountain"
+			],
+			"T.ISL": [
+				"natural.island"
+			],
+			"T.ISLET": [
+				"natural.island"
+			],
+			"T.ISLS": [
+				"natural.island"
+			],
+			"T.MT": [
+				"natural.mountain"
+			],
+			"T.MTS": [
+				"natural.mountain"
+			],
+			"T.PK": [
+				"natural.mountain"
+			],
+			"T.PKS": [
+				"natural.mountain"
+			],
+			"T.PLAT": [
+				"natural"
+			],
+			"T.VAL": [
+				"natural"
+			],
+			"T.VLC": [
+				"natural.mountain"
+			],
+			"V.FRST": [
+				"natural.forest"
+			]
+		},
+		"osm": {
+			"addr:housenumber=*": [
+				"address"
+			],
+			"aeroway=aerodrome": [
+				"transit.airport",
+				"venue"
+			],
+			"amenity=bus_station": [
+				"transit.station"
+			],
+			"amenity=college": [
+				"venue.campus"
+			],
+			"amenity=ferry_terminal": [
+				"transit.port"
+			],
+			"amenity=grave_yard": [
+				"venue.cemetery"
+			],
+			"amenity=place_of_worship": [
+				"venue"
+			],
+			"amenity=university": [
+				"venue.campus"
+			],
+			"boundary=administrative": [
+				"place"
+			],
+			"boundary=national_park": [
+				"venue.park"
+			],
+			"boundary=postal_code": [
+				"postal"
+			],
+			"highway=bus_stop": [
+				"transit"
+			],
+			"highway=living_street": [
+				"address.street"
+			],
+			"highway=pedestrian": [
+				"address.street"
+			],
+			"highway=primary": [
+				"address.street"
+			],
+			"highway=residential": [
+				"address.street"
+			],
+			"highway=secondary": [
+				"address.street"
+			],
+			"highway=tertiary": [
+				"address.street"
+			],
+			"highway=trunk": [
+				"address.street"
+			],
+			"highway=unclassified": [
+				"address.street"
+			],
+			"historic=monument": [
+				"landmark"
+			],
+			"industrial=port": [
+				"transit.port"
+			],
+			"junction=yes": [
+				"address.intersection"
+			],
+			"landuse=cemetery": [
+				"venue.cemetery"
+			],
+			"landuse=forest": [
+				"natural.forest"
+			],
+			"leisure=park": [
+				"venue.park"
+			],
+			"leisure=stadium": [
+				"venue.stadium"
+			],
+			"natural=bay": [
+				"natural.water"
+			],
+			"natural=beach": [
+				"natural.beach"
+			],
+			"natural=cape": [
+				"natural"
+			],
+			"natural=cliff": [
+				"natural"
+			],
+			"natural=glacier": [
+				"natural"
+			],
+			"natural=peak": [
+				"natural.mountain"
+			],
+			"natural=strait": [
+				"natural.water"
+			],
+			"natural=valley": [
+				"natural"
+			],
+			"natural=volcano": [
+				"natural.mountain"
+			],
+			"natural=water": [
+				"natural.water"
+			],
+			"natural=wood": [
+				"natural.forest"
+			],
+			"place=borough": [
+				"place.borough"
+			],
+			"place=city": [
+				"place.locality"
+			],
+			"place=continent": [
+				"place.continent"
+			],
+			"place=country": [
+				"place.country"
+			],
+			"place=county": [
+				"place.county"
+			],
+			"place=hamlet": [
+				"place.locality"
+			],
+			"place=island": [
+				"natural.island"
+			],
+			"place=islet": [
+				"natural.island"
+			],
+			"place=neighbourhood": [
+				"place.neighbourhood"
+			],
+			"place=ocean": [
+				"natural.water"
+			],
+			"place=province": [
+				"place.region"
+			],
+			"place=quarter": [
+				"place.neighbourhood"
+			],
+			"place=region": [
+				"place.region"
+			],
+			"place=sea": [
+				"natural.water"
+			],
+			"place=state": [
+				"place.region"
+			],
+			"place=suburb": [
+				"place.neighbourhood"
+			],
+			"place=town": [
+				"place.locality"
+			],
+			"place=village": [
+				"place.locality"
+			],
+			"public_transport=station": [
+				"transit.station"
+			],
+			"public_transport=stop_position": [
+				"transit"
+			],
+			"railway=station": [
+				"transit.station"
+			],
+			"tourism=attraction": [
+				"landmark"
+			],
+			"tourism=museum": [
+				"venue"
+			],
+			"waterway=river": [
+				"natural.water"
+			]
+		},
+		"wikidata": {
+			"Q10864048": [
+				"place.region"
+			],
+			"Q123705": [
+				"place.neighbourhood"
+			],
+			"Q1248784": [
+				"transit.airport"
+			],
+			"Q13220204": [
+				"place.county"
+			],
+			"Q165": [
+				"natural.water"
+			],
+			"Q16560": [
+				"venue"
+			],
+			"Q16970": [
+				"venue"
+			],
+			"Q1788454": [
+				"address.intersection"
+			],
+			"Q185113": [
+				"natural"
+			],
+			"Q211690": [
+				"place.borough"
+			],
+			"Q22698": [
+				"venue.park"
+			],
+			"Q23397": [
+				"natural.water"
+			],
+			"Q23413": [
+				"venue"
+			],
+			"Q23442": [
+				"natural.island"
+			],
+			"Q28575": [
+				"place.county"
+			],
+			"Q319608": [
+				"address"
+			],
+			"Q33506": [
+				"venue"
+			],
+			"Q33837": [
+				"natural.island"
+			],
+			"Q34442": [
+				"address.street"
+			],
+			"Q35666": [
+				"natural"
+			],
+			"Q3624078": [
+				"place.country"
+			],
+			"Q37447": [
+				"postal"
+			],
+			"Q3918": [
+				"venue.campus"
+			],
+			"Q3957": [
+				"place.locality"
+			],
+			"Q39594": [
+				"natural.water"
+			],
+			"Q39614": [
+				"venue.cemetery"
+			],
+			"Q39816": [
+				"natural"
+			],
+			"Q40080": [
+				"natural.beach"
+			],
+			"Q4022": [
+				"natural.water"
+			],
+			"Q41176": [
+				"venue"
+			],
+			"Q42523": [
+				"natural.island"
+			],
+			"Q4421": [
+				"natural.forest"
+			],
+			"Q44782": [
+				"transit.port"
+			],
+			"Q46169": [
+				"venue.park"
+			],
+			"Q483110": [
+				"venue.stadium"
+			],
+			"Q486972": [
+				"place.locality"
+			],
+			"Q4989906": [
+				"landmark"
+			],
+			"Q5084": [
+				"place.locality"
+			],
+			"Q5107": [
+				"place.continent"
+			],
+			"Q515": [
+				"place.locality"
+			],
+			"Q532": [
+				"place.locality"
+			],
+			"Q54050": [
+				"natural.mountain"
+			],
+			"Q55488": [
+				"transit.station"
+			],
+			"Q570116": [
+				"landmark"
+			],
+			"Q6256": [
+				"place.country"
+			],
+			"Q644371": [
+				"transit.airport"
+			],
+			"Q79007": [
+				"address.street"
+			],
+			"Q8072": [
+				"natural.mountain"
+			],
+			"Q8502": [
+				"natural.mountain"
+			],
+			"Q8514": [
+				"natural"
+			],
+			"Q928830": [
+				"transit.station"
+			],
+			"Q9430": [
+				"natural.water"
+			],
+			"Q953806": [
+				"transit"
+			]
+		}
+	},
+	"exemptions": {
+		"custom": "A record-specific placetype with no shared meaning, so no answer kind follows from it.",
+		"marketarea": "A commercial grouping such as a media market; it is no answer a caller asks for by name.",
+		"metroarea": "A statistical grouping of localities that overlaps them; the localities hold the place answer.",
+		"planet": "The one record is the Earth, which no geocoding query resolves to.",
+		"timezone": "A time-keeping region, not a place a caller asks to be returned."
+	},
+	"registry": [
+		{
+			"mw:id": 1,
+			"mw:name": "address"
+		},
+		{
+			"mw:id": 2,
+			"mw:name": "address.street"
+		},
+		{
+			"mw:id": 3,
+			"mw:name": "address.intersection"
+		},
+		{
+			"mw:id": 4,
+			"mw:name": "place"
+		},
+		{
+			"mw:id": 5,
+			"mw:name": "place.neighbourhood"
+		},
+		{
+			"mw:id": 6,
+			"mw:name": "place.borough"
+		},
+		{
+			"mw:id": 7,
+			"mw:name": "place.locality"
+		},
+		{
+			"mw:id": 8,
+			"mw:name": "place.county"
+		},
+		{
+			"mw:id": 9,
+			"mw:name": "place.region"
+		},
+		{
+			"mw:id": 10,
+			"mw:name": "place.country"
+		},
+		{
+			"mw:id": 11,
+			"mw:name": "place.continent"
+		},
+		{
+			"mw:id": 12,
+			"mw:name": "postal"
+		},
+		{
+			"mw:id": 13,
+			"mw:name": "natural"
+		},
+		{
+			"mw:id": 14,
+			"mw:name": "natural.mountain"
+		},
+		{
+			"mw:id": 15,
+			"mw:name": "natural.water"
+		},
+		{
+			"mw:id": 16,
+			"mw:name": "natural.island"
+		},
+		{
+			"mw:id": 17,
+			"mw:name": "natural.forest"
+		},
+		{
+			"mw:id": 18,
+			"mw:name": "natural.beach"
+		},
+		{
+			"mw:id": 19,
+			"mw:name": "venue"
+		},
+		{
+			"mw:id": 20,
+			"mw:name": "venue.park"
+		},
+		{
+			"mw:id": 21,
+			"mw:name": "venue.campus"
+		},
+		{
+			"mw:id": 22,
+			"mw:name": "venue.cemetery"
+		},
+		{
+			"mw:id": 23,
+			"mw:name": "venue.stadium"
+		},
+		{
+			"mw:id": 24,
+			"mw:name": "transit"
+		},
+		{
+			"mw:id": 25,
+			"mw:name": "transit.airport"
+		},
+		{
+			"mw:id": 26,
+			"mw:name": "transit.station"
+		},
+		{
+			"mw:id": 27,
+			"mw:name": "transit.port"
+		},
+		{
+			"mw:id": 28,
+			"mw:name": "landmark"
+		}
+	]
+}

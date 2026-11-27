@@ -1,0 +1,30 @@
+{
+	"mw:id": 11,
+	"mw:name": "place.continent",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"continent"
+	],
+	"mw:default_for": [
+		"continent"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"L.CONT"
+		],
+		"osm": [
+			"place=continent"
+		],
+		"wikidata": [
+			"Q5107"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q5107"
+	}
+}

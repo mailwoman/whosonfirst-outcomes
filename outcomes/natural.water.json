@@ -1,0 +1,50 @@
+{
+	"mw:id": 15,
+	"mw:name": "natural.water",
+	"mw:parent": "natural",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"water",
+		"lake",
+		"river",
+		"sea"
+	],
+	"mw:default_for": [
+		"marinearea",
+		"ocean"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"H.BAY",
+			"H.GULF",
+			"H.LK",
+			"H.LKS",
+			"H.OCN",
+			"H.RSV",
+			"H.SD",
+			"H.SEA",
+			"H.STM",
+			"H.STRT"
+		],
+		"osm": [
+			"natural=bay",
+			"natural=strait",
+			"natural=water",
+			"place=ocean",
+			"place=sea",
+			"waterway=river"
+		],
+		"wikidata": [
+			"Q165",
+			"Q23397",
+			"Q39594",
+			"Q4022",
+			"Q9430"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {}
+}

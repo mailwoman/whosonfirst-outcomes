@@ -1,0 +1,30 @@
+{
+	"mw:id": 20,
+	"mw:name": "venue.park",
+	"mw:parent": "venue",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"park"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"L.PRK"
+		],
+		"osm": [
+			"boundary=national_park",
+			"leisure=park"
+		],
+		"wikidata": [
+			"Q22698",
+			"Q46169"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q22698"
+	}
+}

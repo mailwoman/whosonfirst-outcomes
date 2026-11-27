@@ -1,0 +1,38 @@
+{
+	"mw:id": 2,
+	"mw:name": "address.street",
+	"mw:parent": "address",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"street",
+		"road"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"R.RD",
+			"R.ST"
+		],
+		"osm": [
+			"highway=living_street",
+			"highway=pedestrian",
+			"highway=primary",
+			"highway=residential",
+			"highway=secondary",
+			"highway=tertiary",
+			"highway=trunk",
+			"highway=unclassified"
+		],
+		"wikidata": [
+			"Q34442",
+			"Q79007"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q79007"
+	}
+}

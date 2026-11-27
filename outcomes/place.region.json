@@ -1,0 +1,35 @@
+{
+	"mw:id": 9,
+	"mw:name": "place.region",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"region",
+		"state",
+		"province"
+	],
+	"mw:default_for": [
+		"macroregion",
+		"region"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"A.ADM1"
+		],
+		"osm": [
+			"place=province",
+			"place=region",
+			"place=state"
+		],
+		"wikidata": [
+			"Q10864048"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q10864048"
+	}
+}

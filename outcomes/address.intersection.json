@@ -1,0 +1,28 @@
+{
+	"mw:id": 3,
+	"mw:name": "address.intersection",
+	"mw:parent": "address",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"intersection",
+		"junction"
+	],
+	"mw:default_for": [
+		"intersection"
+	],
+	"mw:evidence": {
+		"osm": [
+			"junction=yes"
+		],
+		"wikidata": [
+			"Q1788454"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q1788454"
+	}
+}

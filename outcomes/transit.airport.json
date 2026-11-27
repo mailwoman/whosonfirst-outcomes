@@ -1,0 +1,30 @@
+{
+	"mw:id": 25,
+	"mw:name": "transit.airport",
+	"mw:parent": "transit",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"airport"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"S.AIRF",
+			"S.AIRP"
+		],
+		"osm": [
+			"aeroway=aerodrome"
+		],
+		"wikidata": [
+			"Q1248784",
+			"Q644371"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q1248784"
+	}
+}

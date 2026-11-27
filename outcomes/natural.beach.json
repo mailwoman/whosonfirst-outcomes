@@ -1,0 +1,28 @@
+{
+	"mw:id": 18,
+	"mw:name": "natural.beach",
+	"mw:parent": "natural",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"beach"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"T.BCH"
+		],
+		"osm": [
+			"natural=beach"
+		],
+		"wikidata": [
+			"Q40080"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q40080"
+	}
+}

@@ -1,0 +1,31 @@
+{
+	"mw:id": 28,
+	"mw:name": "landmark",
+	"mw:parent": null,
+	"mw:facet": "role",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"landmark",
+		"attraction"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"S.MNMT"
+		],
+		"osm": [
+			"historic=monument",
+			"tourism=attraction"
+		],
+		"wikidata": [
+			"Q4989906",
+			"Q570116"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q570116"
+	}
+}

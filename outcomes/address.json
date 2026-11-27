@@ -1,0 +1,27 @@
+{
+	"mw:id": 1,
+	"mw:name": "address",
+	"mw:parent": null,
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"address"
+	],
+	"mw:default_for": [
+		"address"
+	],
+	"mw:evidence": {
+		"osm": [
+			"addr:housenumber=*"
+		],
+		"wikidata": [
+			"Q319608"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q319608"
+	}
+}

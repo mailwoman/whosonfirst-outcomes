@@ -1,0 +1,32 @@
+{
+	"mw:id": 8,
+	"mw:name": "place.county",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"county"
+	],
+	"mw:default_for": [
+		"county",
+		"macrocounty"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"A.ADM2"
+		],
+		"osm": [
+			"place=county"
+		],
+		"wikidata": [
+			"Q13220204",
+			"Q28575"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q28575"
+	}
+}

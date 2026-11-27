@@ -1,0 +1,7 @@
+{
+	"custom": "A record-specific placetype with no shared meaning, so no answer kind follows from it.",
+	"marketarea": "A commercial grouping such as a media market; it is no answer a caller asks for by name.",
+	"metroarea": "A statistical grouping of localities that overlaps them; the localities hold the place answer.",
+	"planet": "The one record is the Earth, which no geocoding query resolves to.",
+	"timezone": "A time-keeping region, not a place a caller asks to be returned."
+}

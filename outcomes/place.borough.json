@@ -1,0 +1,25 @@
+{
+	"mw:id": 6,
+	"mw:name": "place.borough",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"borough"
+	],
+	"mw:default_for": [
+		"borough"
+	],
+	"mw:evidence": {
+		"osm": [
+			"place=borough"
+		],
+		"wikidata": [
+			"Q211690"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {}
+}

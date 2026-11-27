@@ -1,0 +1,47 @@
+{
+	"mw:id": 19,
+	"mw:name": "venue",
+	"mw:parent": null,
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"venue"
+	],
+	"mw:default_for": [
+		"arcade",
+		"building",
+		"concourse",
+		"enclosure",
+		"installation",
+		"venue",
+		"wing"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"S.BLDG",
+			"S.CH",
+			"S.CSTL",
+			"S.HSP",
+			"S.HTL",
+			"S.MUS"
+		],
+		"osm": [
+			"aeroway=aerodrome",
+			"amenity=place_of_worship",
+			"tourism=museum"
+		],
+		"wikidata": [
+			"Q16560",
+			"Q16970",
+			"Q23413",
+			"Q33506",
+			"Q41176"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q17350442"
+	}
+}

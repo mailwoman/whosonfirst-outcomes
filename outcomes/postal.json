@@ -1,0 +1,30 @@
+{
+	"mw:id": 12,
+	"mw:name": "postal",
+	"mw:parent": null,
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"postcode",
+		"postal code",
+		"zip code"
+	],
+	"mw:default_for": [
+		"postalcode",
+		"postalregion"
+	],
+	"mw:evidence": {
+		"osm": [
+			"boundary=postal_code"
+		],
+		"wikidata": [
+			"Q37447"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q37447"
+	}
+}

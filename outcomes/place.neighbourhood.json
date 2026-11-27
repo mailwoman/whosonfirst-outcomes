@@ -1,0 +1,35 @@
+{
+	"mw:id": 5,
+	"mw:name": "place.neighbourhood",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"neighbourhood",
+		"neighborhood"
+	],
+	"mw:default_for": [
+		"macrohood",
+		"microhood",
+		"neighbourhood"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"P.PPLX"
+		],
+		"osm": [
+			"place=neighbourhood",
+			"place=quarter",
+			"place=suburb"
+		],
+		"wikidata": [
+			"Q123705"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q123705"
+	}
+}

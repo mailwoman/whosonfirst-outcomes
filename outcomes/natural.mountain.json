@@ -1,0 +1,39 @@
+{
+	"mw:id": 14,
+	"mw:name": "natural.mountain",
+	"mw:parent": "natural",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"mountain",
+		"mount",
+		"peak"
+	],
+	"mw:default_for": [],
+	"mw:evidence": {
+		"geonames": [
+			"T.BUTE",
+			"T.HLL",
+			"T.MT",
+			"T.MTS",
+			"T.PK",
+			"T.PKS",
+			"T.VLC"
+		],
+		"osm": [
+			"natural=peak",
+			"natural=volcano"
+		],
+		"wikidata": [
+			"Q54050",
+			"Q8072",
+			"Q8502"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q8502"
+	}
+}

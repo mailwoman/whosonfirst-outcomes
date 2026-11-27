@@ -1,0 +1,41 @@
+{
+	"mw:id": 10,
+	"mw:name": "place.country",
+	"mw:parent": "place",
+	"mw:facet": "identity",
+	"mw:status": "current",
+	"mw:superseded_by": null,
+	"mw:concepts": [],
+	"name:eng_p": [
+		"country",
+		"nation"
+	],
+	"mw:default_for": [
+		"country",
+		"dependency",
+		"disputed",
+		"nation"
+	],
+	"mw:evidence": {
+		"geonames": [
+			"A.PCL",
+			"A.PCLD",
+			"A.PCLF",
+			"A.PCLI",
+			"A.PCLIX",
+			"A.PCLS",
+			"A.TERR"
+		],
+		"osm": [
+			"place=country"
+		],
+		"wikidata": [
+			"Q3624078",
+			"Q6256"
+		]
+	},
+	"mw:counter_evidence": {},
+	"wof:concordances": {
+		"wd:id": "Q6256"
+	}
+}
